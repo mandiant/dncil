@@ -42,7 +42,7 @@ class CilMethodBodyReaderBase(abc.ABC):
 
     @abc.abstractmethod
     def seek(self, rva: int) -> int:
-        """jump to stream to offset"""
+        """jump to stream offset"""
         ...
 
     def _unpack(self, data_format: str) -> Tuple[Union[int, float], bytes]:
@@ -60,7 +60,7 @@ class CilMethodBodyReaderBase(abc.ABC):
         return struct.unpack(data_format, unpack_bytes)[0], unpack_bytes
 
     def is_arg_operand_instruction(self, insn: Instruction) -> bool:
-        """check if instruction has a argument operand"""
+        """check if instruction has an argument operand"""
         return insn.opcode.value in (
             OpCodeValue.Ldarg,
             OpCodeValue.Ldarg_S,

@@ -136,7 +136,7 @@ class CilMethodBody:
         # header byte gives us the format
         header_byte: int = reader.read_uint8()[0]
 
-        # unsure on this check - may be some edge case handler by dnlib
+        # unsure on this check - may be some edge case handled by dnlib
         if header_byte & CorILMethodSect.KindMask != 1:
             self.size = reader.tell() - self.offset
             return

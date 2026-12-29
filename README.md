@@ -102,7 +102,7 @@ $ pip install dncil
 
 To execute the example scripts be sure to install [`dnfile`](https://github.com/malwarefrank/dnfile). Alternatively, install `dncil` with the development dependencies as described in the `Development` section below.
 
-See [print_cil_from_bytes.py](scripts/print_cil_from_bytes.py) for a quick example of using `dncil`to print the `CIL` instructions found in a byte stream containing a `.NET` managed method.
+See [print_cil_from_bytes.py](scripts/print_cil_from_bytes.py) for a quick example of using `dncil` to print the `CIL` instructions found in a byte stream containing a `.NET` managed method.
 
 ## Development
 
