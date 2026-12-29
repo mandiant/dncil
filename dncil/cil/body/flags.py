@@ -12,7 +12,7 @@ from dncil.cil.enums import CorILMethod
 
 
 class CilMethodBodyFlags:
-    """store maanged method body flags"""
+    """store managed method body flags"""
 
     def __init__(self, flags: int):
         self.value: int = flags
